@@ -1,0 +1,21 @@
+product: Portfólio pessoal e arquivo visual editorial de Publicidade & Propaganda e Fotografia
+personality: [editorial, precise, architectural, analog]
+sizes: [16, 20, 24]
+dir: src/components/Icons.tsx
+avoid:
+  - letters or numbers inside icons
+  - rounded bubbly cartoon shapes
+  - emojis as UI icons
+
+dna:
+  style: outline
+  stroke: 1.6
+  grid: 24
+  padding: 2
+  keylines: { circle: 20, square: 18, portrait: [16, 20], landscape: [20, 16] }
+  corners: { family: crisp, radius: { large: 2, small: 1 }, largeThreshold: 8 }
+  caps: square
+  joins: miter
+  angles: [0, 45, 90]
+  detail: minimal
+  minGap: 2
