@@ -1,0 +1,28 @@
+{
+  "name": "portfolio-arquivo-visual",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portfólio editorial minimalista escuro e arquivo visual de Publicidade & Propaganda e Fotografia em React 19 + Liquid Glass WebGL2",
+  "scripts": {
+    "dev": "vite --port 8766 --strictPort",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 8766 --strictPort"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "motion": "^14.14.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vite": "^7.0.0"
+  }
+}
